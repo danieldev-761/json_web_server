@@ -1,0 +1,50 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Daniel",
+      "correo": "daniel@email.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Frank",
+      "correo": "frank@email.com"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop",
+      "precio": 3500,
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse Gamer",
+      "precio": 120,
+      "stock": 25
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 250,
+      "stock": 12,
+      "id": 3
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "productoId": 2,
+      "cantidad": 3,
+      "estado": "Pendiente"
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "productoId": 1,
+      "cantidad": 1,
+      "estado": "Entregado"
+    }
+  ]
+}

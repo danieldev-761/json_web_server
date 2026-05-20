@@ -1,0 +1,24 @@
+{
+  "name": "crud-json-server",
+  "version": "1.0.0",
+  "description": "CRUD sencillo con JSON Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run server",
+    "server": "json-server --watch data/db.json --routes routes/routes.json --port 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danieldev-761/json_web_server.git"
+  },
+  "keywords": [],
+  "author": "Daniel",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danieldev-761/json_web_server/issues"
+  },
+  "homepage": "https://github.com/danieldev-761/json_web_server#readme",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
